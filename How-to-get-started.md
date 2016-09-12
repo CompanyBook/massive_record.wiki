@@ -1,1 +1,1 @@
-There are no currently written how-to in this wiki (yet), but if you'd like you can head over to [Skalar's blog](http://blog.skalar.no/) to see a [blog entry about how to get things up and running](http://blog.skalar.no/massiverecord-how-to-get-started) on a Rails application. You can also take a quick look at [an example application](https://github.com/strategist922/massive_record_test_app).
+You can take a quick look at [an example application](https://github.com/strategist922/massive_record_test_app).
